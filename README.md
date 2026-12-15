@@ -52,3 +52,4 @@ godot --headless -s test_gameplay.gd
 ## 🌐 Web-Export (WASM / GitHub Pages)
 
 Das Projekt ist für den Godot 4 Web-Export (`gl_compatibility`) vorkonfiguriert und wird via GitHub Action (`.github/workflows/export.yml`) als statisches WebAssembly-Bundle auf GitHub Pages publiziert. Es kann direkt per `<iframe>` in Quarto-Vorlesungsfolien (z. B. `md/quarto/bs/`) eingebettet werden.
+

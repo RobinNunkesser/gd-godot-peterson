@@ -1013,3 +1013,4 @@ func execute_single_step(idx: int) -> void:
 			train_1.position = train_positions[1]
 			narration_label.text = "Schritt 7: Beide Threads haben ihre kritischen Abschnitte serialisiert und kollisionsfrei durchlaufen!"
 			status_label.text = "✅ EINZELSCHRITT-ABLAUF ERFOLGREICH BEENDET!"
+
